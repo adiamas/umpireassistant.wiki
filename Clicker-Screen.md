@@ -34,3 +34,7 @@ Corrects accidental taps. Undo and redo step through your action history one at 
 ## End of Game
 
 Long-press the **Clicker** tab in the navigation bar to open the end-of-game menu, where you can share the final score or reset the clicker for a new game.
+<img width="1080" height="2117" alt="Clicker_Default" src="https://github.com/user-attachments/assets/6c5786e5-b696-48ab-a57d-4d88537994b0" />
+<img width="1080" height="2117" alt="Clicker_SF" src="https://github.com/user-attachments/assets/a4b7c146-eec1-453e-b222-935ae397bef2" />
+<img width="1080" height="2117" alt="Clicker_small_button" src="https://github.com/user-attachments/assets/9ef3b5db-077d-456d-ae99-58af3247f2b1" />
+<img width="1080" height="2117" alt="Clicker_large_button" src="https://github.com/user-attachments/assets/d0f3c12b-d540-476b-800d-f5c7b89363bd" />
