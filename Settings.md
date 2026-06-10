@@ -46,4 +46,6 @@ Assigns pitch count actions to the hardware volume buttons so you can count pitc
 
 ## Screenshots
 
-<img width="360" alt="Settings_Default" src="https://github.com/user-attachments/assets/31ac524c-1c7a-45ea-a9a3-7cd0a5f136b2" />
+<img width="360" alt="Settings_1" src="https://github.com/user-attachments/assets/666776c8-9e7b-40be-a2ce-bfec7ffe17f0" />
+<img width="360" alt="Settings_2" src="https://github.com/user-attachments/assets/43e8be90-a8bc-4bd3-a7d3-ed76f630044a" />
+<img width="360" alt="Settings_3" src="https://github.com/user-attachments/assets/56867994-4b0e-45be-8e2d-909c39746e4a" />
