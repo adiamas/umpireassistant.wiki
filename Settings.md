@@ -43,3 +43,7 @@ Assigns pitch count actions to the hardware volume buttons so you can count pitc
 
 - **Version** — the current app version and build number.
 - **Report a bug** — opens GitHub Issues in your browser.
+
+## Screenshots
+
+<img width="360" alt="Settings_Default" src="https://github.com/user-attachments/assets/31ac524c-1c7a-45ea-a9a3-7cd0a5f136b2" />
