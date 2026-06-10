@@ -13,15 +13,15 @@ Displays the away team, home team, and current inning. The batting team is highl
 
 Displays the current pitch count. Tap each cell to increment:
 
-- **Balls** — increments the ball count. Automatically advances to a new at-bat on a walk.
-- **Strikes** — increments the strike count. Automatically records an out on a strikeout.
-- **Fouls** — behavior depends on your Foul Rules setting.
-- **Outs** — increments the out count. Automatically advances the inning on the third out.
+- **Balls** - increments the ball count. Automatically advances to a new at-bat on a walk.
+- **Strikes** - increments the strike count. Automatically records an out on a strikeout.
+- **Fouls** - behavior depends on your Foul Rules setting.
+- **Outs** - increments the out count. Automatically advances the inning on the third out.
 
 ## Run Scored / New At-Bat
 
-- **Run Scored** — adds a run for the batting team and resets the pitch count.
-- **New At-Bat** — resets the pitch count without adding a run.
+- **Run Scored** - adds a run for the batting team and resets the pitch count.
+- **New At-Bat** - resets the pitch count without adding a run.
 
 ## Game Clock
 
