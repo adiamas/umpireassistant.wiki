@@ -37,13 +37,13 @@ Long-press the **Clicker** tab in the navigation bar to open the end-of-game men
 
 ## Screenshots
 ### Clicker - Default
-<img alt="Clicker_Default" src="https://github.com/user-attachments/assets/6c5786e5-b696-48ab-a57d-4d88537994b0" />
+<img width="540" alt="Clicker_Default" src="https://github.com/user-attachments/assets/6c5786e5-b696-48ab-a57d-4d88537994b0" />
 
 ### Clicker - Strikes and Fouls Counted Together
-<img width="1080" height="2117" alt="Clicker_SF" src="https://github.com/user-attachments/assets/a4b7c146-eec1-453e-b222-935ae397bef2" />
+<img width="540" alt="Clicker_SF" src="https://github.com/user-attachments/assets/a4b7c146-eec1-453e-b222-935ae397bef2" />
 
 ### Clicker - Small buttons
-<img width="1080" height="2117" alt="Clicker_small_button" src="https://github.com/user-attachments/assets/9ef3b5db-077d-456d-ae99-58af3247f2b1" />
+<img width="540" alt="Clicker_small_button" src="https://github.com/user-attachments/assets/9ef3b5db-077d-456d-ae99-58af3247f2b1" />
 
 ### Clicker - Large buttons
-<img width="1080" height="2117" alt="Clicker_large_button" src="https://github.com/user-attachments/assets/d0f3c12b-d540-476b-800d-f5c7b89363bd" />
+<img width="540" alt="Clicker_large_button" src="https://github.com/user-attachments/assets/d0f3c12b-d540-476b-800d-f5c7b89363bd" />
