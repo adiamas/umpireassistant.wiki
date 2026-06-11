@@ -1,4 +1,6 @@
-<img src="UA-balls.png" align="left" width="180" style="margin-right: 16px;">
+<img src="UA-balls.png" align="left" width="100" style="margin-right: 16px;">
+
+<br clear="left">
 
 # Umpire Assistant
 
