@@ -1,6 +1,6 @@
 # Clicker Screen
 
-The Clicker screen is the main game screen. It is the first screen you see when opening the app.
+The Clicker screen is the main game screen. It is the first screen you see when opening the app. The screen stays on while the app is open, so your device will not lock during a game.
 
 ## Score Row
 
@@ -8,6 +8,17 @@ Displays the away team, home team, and current inning. The batting team is highl
 
 - **Tap** the batting team's score box to add a run
 - **Long-press** either score box to assign a team from your roster
+- **Long-press** the inning box to correct the game state
+
+## Correcting the Game State
+
+Long-press the inning box to open the **Update Game State** dialog. Use it to fix the game when it has drifted from what the clicker shows, such as a missed run or a wrong inning.
+
+- **Inning** and **Half** - set the current inning and whether it is the top or bottom half.
+- **Team scores** - adjust the away and home scores.
+- **Balls**, **Strikes**, and **Fouls** - adjust the current pitch count. Each value is limited by your Pitch Count Settings, so you cannot set a count that would already be a walk or an out.
+
+Tap **Confirm** to apply the changes or **Cancel** to discard them. A correction can be reversed with Undo.
 
 ## Pitch Count Row
 
@@ -26,6 +37,13 @@ Displays the current pitch count. Tap each cell to increment:
 ## Game Clock
 
 Displays the remaining game time when a game length is configured. Tap to start or pause the clock. Long-press to reset it. When time expires an alert is shown.
+
+## Inning Limit
+
+When the configured number of innings has been played, an alert is shown and the game clock pauses.
+
+- **Continue Game** - dismisses the alert and resumes the clock if it was running.
+- **Share Game Score** - shares the final score via any app on your device.
 
 ## Undo / Redo
 

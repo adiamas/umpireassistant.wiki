@@ -11,11 +11,12 @@ Configurations let you save different rule sets (e.g. "Rec League", "Tournament"
 
 - **+** - saves the current settings as a new named configuration.
 - **−** - deletes the active configuration (unavailable for Default).
+- **Pencil** - renames the active configuration (unavailable for Default). A configuration cannot be renamed to "Default".
 - **Save Settings** - saves changes to the current configuration.
 
 ## Game Settings
 
-- **Innings per game** - sets the inning limit. An alert is shown when this limit is reached.
+- **Innings per game** - sets the inning limit. An alert is shown and the game clock pauses when this limit is reached.
 - **Game length (min)** - sets the game clock duration. Set to Off to disable the clock.
 
 ## Pitch Count Settings
