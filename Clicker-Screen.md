@@ -65,3 +65,8 @@ Long-press the **Clicker** tab in the navigation bar to open the end-of-game men
 
 ### Large button configuration
 <img width="360" alt="Clicker_large_button" src="https://github.com/user-attachments/assets/d0f3c12b-d540-476b-800d-f5c7b89363bd" />
+
+### Update Game State
+<img width="294" height="606" alt="game_state" src="https://github.com/user-attachments/assets/2af61bd9-6dbd-4284-baac-b512b71dd8ac" />
+
+
